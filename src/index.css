@@ -1,0 +1,90 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main Container */
+.main-div {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
+  color: white;
+}
+
+/* Heading */
+.heading {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Input */
+.input-1 {
+  padding: 12px 15px;
+  width: 250px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/* Button */
+.button-1 {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button-1:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* Result Card */
+.result {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  width: 260px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Text inside result */
+.result p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Error */
+.error {
+  margin-top: 10px;
+  color: #f87171;
+  font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
